@@ -16,7 +16,7 @@ I've also given a lot of it back. The enterprise templates I wrote at [Wednesday
 
 **What I'm building now**
 
-I'm putting all of that into [Off Grid AI](https://getoffgridai.co/), because I think your AI should run on your own phone and computer, offline, with no account. Hundreds of thousands of people have downloaded it, and it hit #1 on Hacker News.
+I'm putting all of that into [Off Grid AI](https://getoffgridai.co/), because I think your AI should run on your own phone and computer, offline, with no account. Hundreds of thousands of people have downloaded it, and it hit #1 on Hacker News. When a model is too big for your device, [Boost](https://getoffgridai.co/boost) runs it for you. It's one key for the open models, and it never stores your prompts or trains on them.
 
 | Project | What you get | Stars |
 |---|---|---|
@@ -29,7 +29,7 @@ I'm putting all of that into [Off Grid AI](https://getoffgridai.co/), because I 
 - Your AI should run on your own device.
 - Local models are good enough now for most people.
 - Open weights are what count.
-- Pay once and own it, instead of paying every month forever.
-- No model is too big to run yourself. If it won't fit, rent a GPU.
+- Pay once for the app and own it.
+- No model is too big. If it won't fit on your device, Boost runs it, and your prompts aren't stored or trained on.
 
 I ship something most days, so follow along to see where it goes. You can also find me on [X @AliChherawalla](https://x.com/AliChherawalla).
